@@ -13,6 +13,6 @@ This project is not maintained anymore.
 In case of anyone wondering about `NtQueryInformationThread`, this is where I got it from
 https://stackoverflow.com/a/32301394.
 
-For anyone looking for a 64-bit version.
-Please use a [fork](https://github.com/5aava/cheatengine-threadstack-finder-x64) by `5aava`
+For anyone looking for a 64-bit version, please use a [fork](https://github.com/5aava/cheatengine-threadstack-finder-x64) by [5aava](https://github.com/5aava)
+
 
